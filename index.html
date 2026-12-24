@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VectorLoom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#6340bd;--glow:#bdaafa">
+<header>
+  <nav><b><i>∿</i>VectorLoom</b><span>NLP / WORD2VEC</span></nav>
+  <h1>Learn words from context</h1>
+  <p>Train a skip-gram model and explore how nearby words shape its predictions.</p>
+</header>
+<main>
+  <aside><h2>Training corpus</h2>
+<label>One sentence per line<textarea id="corpus" rows="11" maxlength="6000" spellcheck="false"></textarea></label>
+<small>Up to 500 tokens and 80 distinct words</small>
+<label>Context radius<select id="radius"><option>1</option><option selected>2</option><option>3</option></select></label>
+<label>Epochs<select id="epochs"><option>10</option><option selected>30</option><option>60</option></select></label>
+<button class="primary" id="fit">Train model →</button>
+<div class="row"><button id="reset">Example</button><button id="save">Export vectors</button></div>
+
+    <p id="notice" role="alert"></p>
+  </aside>
+  <section aria-label="Results">
+<div class="stats" id="metrics"></div>
+<h2>Training loss</h2>
+<div id="curve"></div>
+<div class="row"><small>Epoch 1</small><small id="last"></small></div>
+<label>Inspect a word<select id="word"></select></label>
+<div id="neighbors"></div>
+<details><summary>Inspect learned vector and contexts</summary><div id="vector"></div></details>
+</section>
+</main>
+<footer>ASTRA LABS　 /　 LOCAL PROCESSING　 /　 24 DEC 2026</footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
