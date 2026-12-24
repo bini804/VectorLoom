@@ -1,6 +1,14 @@
 # VectorLoom
 
-Train a small Word2Vec skip-gram model from scratch and inspect how word contexts affect its predictions. The default corpus is a teaching example with 29 vocabulary entries and 160 ordered pairs at radius 2.
+**Natural language processing** · Train a small Word2Vec model and see how shared context changes word similarity.
+
+![Training loss curve and nearest neighbors for cat, with dog ranked first](./preview.png)
+
+**[Download app ZIP](https://github.com/bini804/VectorLoom/archive/refs/heads/main.zip)** · [Full-size preview](./preview.png) · [Tests](./test.cjs)
+
+Extract the ZIP and open `index.html` in a browser. The app runs offline.
+
+> **Try it** — Select **cat** and compare its closest word, **dog**, with the words the model expects nearby.
 
 ## Run
 
